@@ -1,0 +1,15 @@
+{
+  "name": "Portal Pangkalan Data 11 RGK",
+  "short_name": "11 RGK DB",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b2518",
+  "theme_color": "#1b4332",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
