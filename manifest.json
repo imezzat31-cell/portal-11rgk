@@ -1,15 +1,24 @@
 {
   "name": "Portal Pangkalan Data 11 RGK",
-  "short_name": "11 RGK DB",
+  "short_name": "Portal 11 RGK",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#0b2518",
   "theme_color": "#1b4332",
   "icons": [
     {
-      "src": "/icon.png",
-      "sizes": "2000x2000",
-      "type": "image/png"
+      "src": "https://flaticon.com",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
