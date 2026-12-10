@@ -1,123 +1,18 @@
 <!DOCTYPE html>
-<html lang="ms">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Portal 11 RGK</title>
-
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" content="#1b4332">
-  <link rel="manifest" href="/manifest.json">
-  <link rel="apple-touch-icon" href="/icon.png">
-
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background-color: #0b2518;
-      font-family: Arial, sans-serif;
-    }
-    iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      display: block;
-    }
-    #amaranChrome {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: linear-gradient(135deg, #0b2518 0%, #1b4332 100%);
-      color: white;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 25px;
-      z-index: 9999;
-    }
-    .kad-amaran {
-      background: #ffffff;
-      color: #1e293b;
-      padding: 28px 22px;
-      border-radius: 12px;
-      max-width: 380px;
-      border-top: 6px solid #d4af37;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-    }
-    .btn-chrome {
-      display: inline-block;
-      margin-top: 16px;
-      padding: 13px 22px;
-      background: #1a73e8;
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 6px;
-      font-size: 14px;
-      width: 100%;
-    }
-  </style>
-</head>
-<body>
-
-  <div id="amaranChrome">
-    <div class="kad-amaran">
-      <h2 style="color:#1b4332; font-size:18px; margin-bottom:8px;">🛡️ PORTAL 11 RGK</h2>
-      <p style="font-size:13px; color:#475569; line-height:1.5;">
-        Untuk paparan skrin penuh yang lancar, portal ini <b>wajib dibuka menggunakan Google Chrome</b>.
-      </p>
-      <a id="pautanBukaChrome" href="#" class="btn-chrome">🌐 BUKA DALAM GOOGLE CHROME</a>
-      <p style="font-size:11px; color:#64748b; margin-top:12px;">
-        Jika tidak berpindah secara automatik, ketik ikon <b>⋮</b> atau <b>Kongsi (Share)</b> di penjuru skrin dan pilih <b>Open in Chrome</b>.
-      </p>
-    </div>
-  </div>
-
-<iframe id="bingkaiPortal" src="https://google.com" allow="geolocation; microphone; camera"></iframe>
-
-
-  <script>
-    (function() {
-      var ua = navigator.userAgent || navigator.vendor || window.opera;
-      var urlSemasa = window.location.href;
-      var urlTanpaProtokol = urlSemasa.replace(/^https?:\/\//i, "");
-
-      var isAndroid = /android/i.test(ua);
-      var isIOS = /iPhone|iPad|iPod/i.test(ua);
-      var isInApp = /FBAN|FBAV|Instagram|WhatsApp|Telegram|Line|MicroMessenger|wv/i.test(ua);
-      var isChromeIOS = /CriOS/i.test(ua);
-      var isChromeAndroid = /Chrome/i.test(ua) && !/EdgA|OPR|SamsungBrowser/i.test(ua) && !isInApp;
-
-      var amaran = document.getElementById("amaranChrome");
-      var btn = document.getElementById("pautanBukaChrome");
-      var bingkai = document.getElementById("bingkaiPortal");
-
-      if (isAndroid && (!isChromeAndroid || isInApp)) {
-        var intentUrl = "intent://" + urlTanpaProtokol + "#Intent;scheme=https;package=com.android.chrome;end;";
-        btn.href = intentUrl;
-        amaran.style.display = "flex";
-        bingkai.style.display = "none";
-        window.location.href = intentUrl;
-      } else if (isIOS && !isChromeIOS) {
-        var chromeIosUrl = "googlechromes://" + urlTanpaProtokol;
-        btn.href = chromeIosUrl;
-        amaran.style.display = "flex";
-        bingkai.style.display = "none";
-        window.location.href = chromeIosUrl;
-      }
-    })();
-
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function() {
-        navigator.serviceWorker.register('/sw.js').catch(function() {});
-      });
-    }
-  </script>
-
-</body>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portal 11 RGK</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <meta name="theme-color" content="#1b4332">
+    <style>
+      body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0b2518; }
+      iframe { width: 100%; height: 100%; border: none; }
+    </style>
+  </head>
+  <body>
+    <iframe src="https://script.google.com/macros/s/AKfycbwQ-QxVCvvDkbSUFZhSL34tRJG31IT8wHKJOoRRmirqduTJbxxjKwdY6XGwVh2aQI8lWQ/exec"></iframe>
+  </body>
 </html>
